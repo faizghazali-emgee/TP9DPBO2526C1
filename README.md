@@ -99,24 +99,25 @@ Setiap pengiriman form atau klik tombol **Hapus** menggunakan metode `POST` ke `
 
 Didalam MVP ini, ada 2 daftar yang disediakan.
 - Kandidat
-<img src="Dokumentasi/DaftarKandidat.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/DaftarKandidat.png" alt="Daftar Kandidat" width="500px"> 
 
 - Lowongan
-<img src="Dokumentasi/DaftarLowongan.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/DaftarLowongan.png" alt="Daftar Lowongan" width="500px"> 
 
 lalu ada fitur CRUD yang dibuat.
 - Kandidat
 ada form create dan edit
-<img src="Dokumentasi/FormKandidat.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/FormKandidat.png" alt="Create Kandidat" width="500px"> 
 
-<img src="Dokumentasi/UbahKandidat.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/UbahKandidat.png" alt="Edit Kandidat" width="500px"> 
 
 - Lowongan
 ada form create dan edit juga
-<img src="Dokumentasi/FormLowongan.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/FormLowongan.png" alt="Create Lowongan" width="500px"> 
 
-<img src="Dokumentasi/UbahLowongan.png" alt="Daftar Aset" width="500px"> 
+<img src="Dokumentasi/UbahLowongan.png" alt="Edit Lowongan" width="500px"> 
 
 
 serta fitur hapus untuk keduanya
-<img src="Dokumentasi/Hapus.png" alt="Daftar Aset" width="500px"> 
+
+<img src="Dokumentasi/Hapus.png" alt="Hapus" width="500px"> 
